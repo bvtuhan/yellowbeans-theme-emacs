@@ -321,6 +321,21 @@
    `(org-priority ((t (:foreground ,yellowbeans-bad :weight bold))))
    `(org-sexp-date ((t (:foreground ,yellowbeans-moss-green))))
 
+   ;; org-modern
+   `(org-modern-tag ((t (:inherit org-modern-label :foreground ,yellowbeans-white-1 :background ,yellowbeans-black-4))))
+   `(org-modern-todo ((t (:inherit org-modern-label :foreground ,yellowbeans-neutral :background ,yellowbeans-neutral-bg :weight semibold :inverse-video nil))))
+   `(org-modern-done ((t (:inherit org-modern-label :foreground ,yellowbeans-good :background ,yellowbeans-good-bg :weight semibold :inverse-video nil))))
+   `(org-modern-priority ((t (:inherit org-modern-label :foreground ,yellowbeans-bad :background ,yellowbeans-bad-bg :weight semibold :inverse-video nil))))
+   `(org-modern-date-active ((t (:inherit org-modern-label :foreground ,yellowbeans-moss-green :background ,yellowbeans-black-4))))
+   `(org-modern-date-inactive ((t (:inherit org-modern-label :foreground ,yellowbeans-gray-3 :background ,yellowbeans-black-2))))
+   `(org-modern-time-active ((t (:inherit org-modern-label :foreground ,yellowbeans-bg :background ,yellowbeans-moss-green :weight semibold))))
+   `(org-modern-time-inactive ((t (:inherit org-modern-label :foreground ,yellowbeans-white-2 :background ,yellowbeans-black-4))))
+   `(org-modern-internal-target ((t (:inherit org-modern-label :foreground ,yellowbeans-perano-blue :background ,yellowbeans-black-4))))
+   `(org-modern-radio-target ((t (:inherit org-modern-label :foreground ,yellowbeans-olive-green :background ,yellowbeans-good-bg))))
+   `(org-modern-block-name ((t (:foreground ,yellowbeans-gray-3 :height 0.8 :weight light))))
+   `(org-modern-progress-complete ((t (:foreground ,yellowbeans-bg :background ,yellowbeans-good))))
+   `(org-modern-progress-incomplete ((t (:foreground ,yellowbeans-white-1 :background ,yellowbeans-black-4))))
+
    ;; doom-modeline
    `(doom-modeline ((t (:inherit mode-line))))
    `(doom-modeline-inactive ((t (:inherit mode-line-inactive))))
