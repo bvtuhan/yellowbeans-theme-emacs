@@ -244,6 +244,41 @@
    `(eglot-semantic-declaration
      ((t (:weight normal))))
 
+   ;; popup
+   `(popup-face ((t (:foreground ,yellowbeans-fg :background ,yellowbeans-black-4))))
+   `(popup-tip-face ((t (:foreground ,yellowbeans-fg :background ,yellowbeans-black-4))))
+   `(popup-summary-face ((t (:foreground ,yellowbeans-white-2 :background ,yellowbeans-black-4))))
+   `(popup-scroll-bar-foreground-face ((t (:background ,yellowbeans-gray-2))))
+   `(popup-scroll-bar-background-face ((t (:background ,yellowbeans-black-2))))
+   `(popup-isearch-match ((t (:foreground ,yellowbeans-gold-yellow :background ,yellowbeans-gray-1 :weight bold))))
+   `(popup-menu-face ((t (:inherit popup-face))))
+   `(popup-menu-mouse-face ((t (:foreground ,yellowbeans-bg :background ,yellowbeans-gold-yellow))))
+   `(popup-menu-selection-face ((t (:foreground ,yellowbeans-fg :background ,yellowbeans-gray-1 :weight bold))))
+   `(popup-menu-summary-face ((t (:inherit popup-summary-face))))
+
+   ;; flycheck
+   `(flycheck-error ((t (:underline (:color ,yellowbeans-bad :style wave)))))
+   `(flycheck-warning ((t (:underline (:color ,yellowbeans-neutral :style wave)))))
+   `(flycheck-info ((t (:underline (:color ,yellowbeans-good :style wave)))))
+   `(flycheck-fringe-error ((t (:foreground ,yellowbeans-bad))))
+   `(flycheck-fringe-warning ((t (:foreground ,yellowbeans-neutral))))
+   `(flycheck-fringe-info ((t (:foreground ,yellowbeans-good))))
+   `(flycheck-error-list-error ((t (:foreground ,yellowbeans-bad :weight bold))))
+   `(flycheck-error-list-warning ((t (:foreground ,yellowbeans-neutral :weight bold))))
+   `(flycheck-error-list-info ((t (:foreground ,yellowbeans-good :weight bold))))
+   `(flycheck-error-list-filename ((t (:foreground ,yellowbeans-fg))))
+   `(flycheck-error-list-line-number ((t (:foreground ,yellowbeans-gold-yellow))))
+   `(flycheck-error-list-column-number ((t (:foreground ,yellowbeans-gold-yellow))))
+   `(flycheck-error-list-id ((t (:foreground ,yellowbeans-morningglory-blue))))
+   `(flycheck-error-list-checker-name ((t (:foreground ,yellowbeans-gray-3))))
+   `(flycheck-error-list-highlight ((t (:background ,yellowbeans-black-2))))
+   `(flycheck-posframe-face ((t (:foreground ,yellowbeans-fg :background ,yellowbeans-black-4))))
+   `(flycheck-posframe-background-face ((t (:background ,yellowbeans-black-4))))
+   `(flycheck-posframe-border-face ((t (:foreground ,yellowbeans-gray-2))))
+   `(flycheck-posframe-error-face ((t (:foreground ,yellowbeans-bad :background ,yellowbeans-black-4))))
+   `(flycheck-posframe-warning-face ((t (:foreground ,yellowbeans-neutral :background ,yellowbeans-black-4))))
+   `(flycheck-posframe-info-face ((t (:foreground ,yellowbeans-good :background ,yellowbeans-black-4))))
+
    ;; flymake
    `(flymake-error ((t (:underline (:color ,yellowbeans-bad :style wave)))))
    `(flymake-note ((t (:underline (:color ,yellowbeans-good :style wave)))))
